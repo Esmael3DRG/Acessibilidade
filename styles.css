@@ -1,0 +1,68 @@
+/* Fonte base */
+:root {
+  --esmael-font-size: 100%;
+}
+
+* { box-sizing: border-box; }
+html { font-size: var(--esmael-font-size); }
+body {
+  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  line-height: 1.6;
+}
+
+/* Foco visível */
+:focus {
+  outline: 3px solid #0d6efd;
+  outline-offset: 2px;
+}
+
+/* Skip link */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: #0d6efd;
+  color: #fff;
+  padding: .5rem .75rem;
+  border-radius: .5rem;
+  z-index: 1000;
+}
+.skip-link:focus {
+  left: .5rem;
+  top: .5rem;
+}
+
+/* Toolbar de acessibilidade */
+.a11y-toolbar {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  display: flex;
+  gap: .5rem;
+  z-index: 1100;
+}
+
+.hero {
+  min-height: 60vh;
+  background: linear-gradient(180deg, rgba(13,110,253,.06), transparent);
+  display: grid;
+  place-items: center;
+  text-align: center;
+}
+
+.brand { color: #0d6efd; }
+
+/* Alto contraste */
+body.contrast, body.contrast .card, body.contrast .navbar, body.contrast .bg-body {
+  background: #000 !important;
+  color: #fff !important;
+}
+body.contrast a { color: #0df !important; text-decoration: underline; }
+body.contrast .btn { border-color: #fff !important; color: #fff !important; }
+body.contrast .card { border: 1px solid #fff !important; }
+
+/* Redução de movimento */
+.reduce-motion * {
+  transition: none !important;
+  animation: none !important;
+}
